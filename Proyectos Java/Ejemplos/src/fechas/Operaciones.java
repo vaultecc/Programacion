@@ -2,6 +2,7 @@ package fechas;
 
 import java.time.DayOfWeek;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 import java.time.LocalTime;
 import java.util.Scanner;
 
@@ -21,7 +22,7 @@ public class Operaciones {
 		int dia = teclado.nextInt();
 		
 		fecha1 = LocalDate.of(year, mes, dia);
-		System.out.println(fecha1);*/
+		System.out.println(fecha1);
 		//Opción 2: Generar objtos a partir de string
 		LocalDate fecha2;
 		System.out.println("Introduce tu fecha de nacimiento(aaaa-mm-dd)");
@@ -39,7 +40,7 @@ public class Operaciones {
 		
 		
 		DayOfWeek diasTotales = fecha2.getDayOfWeek();
-		System.out.println(diasTotales);
+		System.out.println(diasTotales);*/
 		
 		LocalTime hora1;
 		System.out.println("dame una hora");
@@ -49,6 +50,15 @@ public class Operaciones {
 		
 		hora1 = LocalTime.of(hora, minutos);
 		System.out.println(hora1);
+		
+		/*LocalTime hora2;
+		String cadenahora= "15:30";
+		hora2 = LocalTime.parse(cadenahora);
+		LocalDateTime ahora;*/
+		
+		LocalDateTime ahora1 = LocalDateTime.now();
+		System.out.println(ahora1);
+	
 		
 	}
 
