@@ -16,16 +16,29 @@ public class Ejercicio6 {
 		String proyectosT;
 		boolean proyectosTerminados;
 		
+		double salarioJefe,salarioEncargado,salarioOficinistas;
+		int numeroOficinistas;
+		
 		do {
 			System.out.println("La empresa ha terminado todos los proyectos (Si/No)");
 			proyectosT=teclado.next();
 		} while (!proyectosT.equalsIgnoreCase("Si") && !proyectosT.equalsIgnoreCase("No"));
-		
 		if (proyectosT.equalsIgnoreCase("Si")) {
-			
+			proyectosTerminados=true;
+		} else if (proyectosT.equalsIgnoreCase("No")) {
+			proyectosTerminados=false;
 		}
 		
-
+		System.out.println("Introduce el salario del Jefe");
+		salarioJefe=teclado.nextDouble();
+		System.out.println("Introduce el salario del encargado");
+		salarioEncargado=teclado.nextDouble();
+		System.out.println("Introduce el sueldo de todos los oficinistas");
+		salarioOficinistas = teclado.nextDouble();
+		System.out.println("Introduce el número de oficinistas");
+		numeroOficinistas = teclado.nextInt();
+		
+		
 	}
 
 }
