@@ -25,8 +25,9 @@ public class Diego1 {
 		int totalUnidades=0;
 		
 	do {
+		System.out.print("");
 		System.out.println("Introduce el nombre del producto");
-		 String nombre = teclado.nextLine(); nombre = teclado.nextLine();//Tengo que pedir 2 veces el nombre porque en la segunda vuelta se lo salta
+		String nombre = teclado.nextLine();//Tengo que pedir 2 veces el nombre porque en la segunda vuelta se lo salta
 		 
 		do {
 		System.out.println("Introduce el número de unidades del producto");
