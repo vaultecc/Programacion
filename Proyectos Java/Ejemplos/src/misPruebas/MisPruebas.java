@@ -9,8 +9,10 @@ public class MisPruebas {
 		Scanner teclado = new Scanner(System.in);
 		
 		
-		Rectangle rectangulo = new Rectangle(0,0,10,5);
-		System.out.println(rectangulo);
+		double prueba = 12.91;
+		prueba = Math.floor(prueba*100)/100;
+		
+		System.out.println(prueba);
 	}
 
 }
