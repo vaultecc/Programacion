@@ -1,5 +1,6 @@
 package utilizandoObjetos;
 
+import java.time.DateTimeException;
 import java.time.LocalDate;
 
 import libtarea3.CuentaBancaria;
@@ -16,6 +17,8 @@ public class Ejercicio01 {
 			cuentaPrivada = new CuentaBancaria(300, LocalDate.of(2027, 9, 01));
 		} catch (IllegalArgumentException ex1) {
 			System.out.println(ex1.getMessage());
+		} catch (DateTimeException ex2) {
+			System.out.println(ex2.getMessage());
 		}
 		
 		//2.2
@@ -26,10 +29,27 @@ public class Ejercicio01 {
 		}
 		
 		//2.3
-		cuentaPrivada = new CuentaBancaria(1000.00, LocalDate.of(2021, 7, 01), -200);
+		try {
+			cuentaPrivada = new CuentaBancaria(1000.00, LocalDate.of(2021, 7, 01), -200);
+		} catch (IllegalArgumentException ex1) {
+			System.out.println(ex1.getMessage());
+			cuentaPrivada = new CuentaBancaria();
+		}	catch (DateTimeException ex2) {
+			System.out.println(ex2.getMessage());
+			cuentaPrivada = new CuentaBancaria();
+		}
+		
 
 		//2.4
-		cuentaConjunta = new CuentaBancaria(200, LocalDate.of(2021, 7, 01));
+		try {
+			cuentaConjunta = new CuentaBancaria(200, LocalDate.of(2021, 7, 01));
+		} catch (IllegalArgumentException ex1) {
+			System.out.println(ex1.getMessage());
+			cuentaConjunta = new CuentaBancaria();
+		}	catch (DateTimeException ex2) {
+			System.out.println(ex2.getMessage());
+			cuentaConjunta = new CuentaBancaria();
+		}
 		
 		//2.5	
 		cuentaFamiliar = new CuentaBancaria();
@@ -55,13 +75,34 @@ public class Ejercicio01 {
 		System.out.printf("Número de días abierta la cuenta: %d%n" , cuentaPrivada.getDiasCuenta());
 		
 		//4.1
-		cuentaFamiliar.ingresar(100);
+		try {
+			cuentaFamiliar.ingresar(100);
+		} catch (IllegalArgumentException ex1) {
+			System.out.println(ex1.getMessage());
+		} catch (IllegalStateException ex2) {
+			System.out.println(ex2.getMessage());
+		} 
+		
 		
 		//4.2
-		cuentaConjunta.extraer(100);
+		try {
+			cuentaConjunta.extraer(100);
+		} catch (IllegalArgumentException ex1) {
+			System.out.println(ex1.getMessage());
+		} catch (IllegalStateException ex2) {
+			System.out.println(ex2.getMessage());
+		} 
+		
 		
 		//4.3
-		cuentaPrivada.transferir(1100, cuentaFamiliar);
+		try {
+			cuentaPrivada.transferir(1100, cuentaFamiliar);	
+		} catch (IllegalArgumentException ex1) {
+			System.out.println(ex1.getMessage());
+		} catch (IllegalStateException ex2) {
+			System.out.println(ex2.getMessage());
+		} 
+		
 		
 		System.out.println();
 		

@@ -28,7 +28,7 @@ public class Diego1 {
 		System.out.print("");
 		System.out.println("Introduce el nombre del producto");
 		String nombre = teclado.nextLine();//Tengo que pedir 2 veces el nombre porque en la segunda vuelta se lo salta
-		 
+		
 		do {
 		System.out.println("Introduce el número de unidades del producto");
 		unidadesProducto = teclado.nextInt();
@@ -46,7 +46,7 @@ public class Diego1 {
 			} else {
 				importe +=precioResto;
 			}
-		}
+		} 
 		//Calculamos el importe
 		importe = Math.floor(importe * 100) / 100;
 		totalImportes += importe;

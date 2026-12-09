@@ -50,10 +50,6 @@ public class Ejercicio02 {
 				Dado.getNumeroVecesCaraGlobal(2),
 				Dado.getNumeroVecesCaraGlobal(3),
 				Dado.getNumeroVecesCaraGlobal(4));
-		
-		
-		
-
 	}
 
 }
