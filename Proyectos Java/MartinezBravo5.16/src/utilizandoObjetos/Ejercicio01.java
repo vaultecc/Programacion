@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 import libtarea3.CuentaBancaria;
 
-public class Ejercicio1 {
+public class Ejercicio01 {
 
 	public static void main(String[] args) {
 
@@ -51,7 +51,7 @@ public class Ejercicio1 {
 		//3.5
 		System.out.printf("La cuenta está en descubierto?  %b%n" , cuentaPrivada.isDescubierta());
 		
-		//3.5
+		//3.6
 		System.out.printf("Número de días abierta la cuenta: %d%n" , cuentaPrivada.getDiasCuenta());
 		
 		//4.1
