@@ -14,7 +14,7 @@ public class Ejercicio02 {
 		System.out.printf("Número de lanzamientos realizados: %d%n" ,Dado.getNumeroLanzamientosGlobal());
 		
 		//1.3
-		System.out.printf("Veces que ha salido 1:%d ,2:%d ,3:%d ,4:%d%n",
+		System.out.printf("Veces que ha salido las caras 1:%d ,2:%d ,3:%d ,4:%d%n",
 				Dado.getNumeroVecesCaraGlobal(1),
 				Dado.getNumeroVecesCaraGlobal(2),
 				Dado.getNumeroVecesCaraGlobal(3),
@@ -45,11 +45,16 @@ public class Ejercicio02 {
 		//3.2
 		System.out.printf("Número de lanzamientos realizados: %d%n" ,Dado.getNumeroLanzamientosGlobal());
 		//3.3
-		System.out.printf("Veces que ha salido 1:%d ,2:%d ,3:%d ,4:%d%n",
+		try {
+			System.out.printf("Veces que ha salido las caras 1:%d ,2:%d ,3:%d ,4:%d%n",
 				Dado.getNumeroVecesCaraGlobal(1),
 				Dado.getNumeroVecesCaraGlobal(2),
 				Dado.getNumeroVecesCaraGlobal(3),
 				Dado.getNumeroVecesCaraGlobal(4));
+		} catch (IllegalArgumentException ex1) {
+			System.out.println("Error: " + ex1.getMessage());
+		}
+		
 	}
 
 }
