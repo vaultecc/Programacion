@@ -74,6 +74,7 @@ public class Ejercicio1 {
 		System.out.println();
 		System.out.println("-----------------------------------");
 		System.out.println("Bombilla 1");
+		
 		// 5.1
 		System.out.printf("Potencia: %.2f%n", bombilla1.getPotencia());
 		// 5.2
