@@ -82,8 +82,8 @@ public class Ejercicio2 {
 		System.out.printf("Estado actual del bombo: %s%n", bombo2.toString());
 		
 		// 2.3
-		
-		for (int i = 0; i< bombo2.getCapacidad(); i++) {
+		System.out.println("-----EXTRAEMOS LAS BOLAS-----");
+		for (int i = 0; i< (int)(Math.random()*(14-11+1)+11); i++) {
 			try {
 				System.out.printf("Ha salido la bola: %d%n", bombo2.extraerBola()); 
 			} catch (IllegalArgumentException ex1) {
@@ -91,5 +91,11 @@ public class Ejercicio2 {
 			}
 			Utilidades.esperar(1);
 		}
+		System.out.printf("%n -----MOSTRAMOS LA INFORMACION----- %n");
+		System.out.printf("Estado actual del bombo: %s%n", bombo2.toString());
+		System.out.printf("Listado de bolas extraidas: %s%n", bombo2.getBolasExtraidas());
+		System.out.printf("Bolas extraidas del bombo: %d%n", bombo2.getCantidadBolasExtraidas());
+		System.out.printf("Listado de bolas restantes: %s%n", bombo2.getBolasRestantes());
+		System.out.printf("Bolas restantes del bombo: %s%n", bombo2.getCantidadBolasRestantes());
 	}
 }
