@@ -62,7 +62,7 @@ public class Ejercicio1 {
 			Utilidades.esperar(1);
 		}
 		
-		// 4.4, 4.5
+		// 4.3, 4.4
 		try {
 			bombilla2.apagar();
 			bombilla3.encender();

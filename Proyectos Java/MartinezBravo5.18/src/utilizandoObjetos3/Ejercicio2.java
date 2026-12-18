@@ -83,10 +83,11 @@ public class Ejercicio2 {
 		
 		// 2.3
 		System.out.println("-----EXTRAEMOS LAS BOLAS-----");
-		for (int i = 0; i< (int)(Math.random()*(14-11+1)+11); i++) {
+		int numRandom =(int)(Math.random()*(14-11+1)+11);
+		for (int i = 0; i< numRandom; i++) {
 			try {
 				System.out.printf("Ha salido la bola: %d%n", bombo2.extraerBola()); 
-			} catch (IllegalArgumentException ex1) {
+			} catch (IllegalStateException ex1) {
 				System.out.printf("Error: %s%n", ex1.getMessage());
 			}
 			Utilidades.esperar(1);
